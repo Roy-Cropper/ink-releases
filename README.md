@@ -8,6 +8,10 @@ Draw a line and let go. The line comes alive and keeps replaying your exact gest
 
 **[⬇ Get the latest version](https://github.com/Roy-Cropper/ink-releases/releases/latest)**: on that page, open **Assets** and tap **INK.apk**.
 
+Or scan this with your phone's camera to download straight away:
+
+<img src="INK-download-QR.png" alt="QR code linking to the INK.apk download" width="280">
+
 ## Install on Android
 
 1. Download **INK.apk** on your phone (Android 7.0 or newer).
